@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-19.1",
+  "version": "2026-12-04.1",
   "codexClientVersion": "0.159.0",
   "providers": [
     {
@@ -336,9 +336,9 @@
           ]
         },
         "pricing": {
-          "inputPerMTok": 2,
-          "cachedInputPerMTok": 0.1,
-          "outputPerMTok": 10
+          "inputPerMTok": 4,
+          "cachedInputPerMTok": 0.2,
+          "outputPerMTok": 20
         },
         "economyModel": "gemini-3.8-flash"
       },
@@ -359,9 +359,9 @@
           ]
         },
         "pricing": {
-          "inputPerMTok": 2,
-          "cachedInputPerMTok": 0.1,
-          "outputPerMTok": 10
+          "inputPerMTok": 4,
+          "cachedInputPerMTok": 0.2,
+          "outputPerMTok": 20
         },
         "economyModel": "gemini-3.8-flash"
       },
